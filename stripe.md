@@ -1,0 +1,1 @@
+Stripe is the payment gateway used generally used for checkout. It has built in checkout and we can also make custom checkout
